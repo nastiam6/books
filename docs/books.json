@@ -59,8 +59,10 @@
   "rating": null,
   "rating_count": 0,
   "id": "никанабокова|аятебянет",
-  "image": "covers/73b3c9f1a7e0.jpg",
-  "pins": [],
+  "image": "https://i.pinimg.com/736x/4a/d9/18/4ad9184ec03964fb9af09924a291a66c.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShz5K4rAcjqXel3B7X_zjCiP1Bgq3ERywU6BQDOO8qmAahN6/"
+  ],
   "added": null,
   "source": "screenshot",
   "section": "психология"
@@ -980,5 +982,1047 @@
    "https://www.pinterest.com/pin/e1_AfqPShzstpdylinU1oexlQ2QTcmWkEGo6zDU5RH2CyPNtLuoTN85/"
   ],
   "added": "Wed, 28 Oct 2026 08:57:48 GMT"
+ },
+ {
+  "title": "Ёлочная ферма «Аромат зимы»",
+  "author": "Лори Гилмор",
+  "year": null,
+  "country": "США",
+  "genres": [
+   "Современный любовный роман",
+   "Уютная проза"
+  ],
+  "title_original": "",
+  "author_original": "Lori Gilmore",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "lorigilmore|елочнаяфермаароматзимы",
+  "image": "https://i.pinimg.com/736x/58/0f/f8/580ff83db2dc45ebcc15645c223a1483.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShwOw7dFKtGl1o0yODh5jb2y6wwwPlxQ6Ode8ViISpHzcibF/"
+  ],
+  "added": "Thu, 20 Aug 2026 20:07:42 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Подсознательный бог",
+  "author": "Виктор Франкл",
+  "year": 1948,
+  "country": "Австрия",
+  "genres": [
+   "Психотерапия и методы",
+   "Философия",
+   "Религия"
+  ],
+  "title_original": "Der unbewusste Gott",
+  "author_original": "Viktor Frankl",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "viktorfrankl|derunbewusstegott",
+  "image": "https://i.pinimg.com/736x/26/a8/23/26a823ffed56caec97491c9321750d43.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShyQTRgK2HCiz2LmgjIkFQdlI03hy74MSu5Y3GSfR-7Z48N1/"
+  ],
+  "added": "Thu, 08 Oct 2026 16:20:51 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Мистер Скеффингтон",
+  "author": "Элизабет фон Арним",
+  "year": 1940,
+  "country": "Великобритания",
+  "genres": [
+   "Зарубежная классика",
+   "Психологический роман",
+   "Сатира и юмор"
+  ],
+  "title_original": "Mr. Skeffington",
+  "author_original": "Elizabeth von Arnim",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "elizabethvonarnim|mrskeffington",
+  "image": "https://i.pinimg.com/736x/dc/fb/14/dcfb14d4a05cedef38bda9ced27eddd5.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShx_DMd_u60TEGOgzG5eMvBAIqURF7PGpDXyjayQbD91GnkA/",
+   "https://www.pinterest.com/pin/e1_AfqPShzLeRPMKRtSefhQkFk50_OuwWb0XM-hUfSHg0O1DqdJV8qF/"
+  ],
+  "added": "Tue, 08 Dec 2026 11:00:21 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Три новеллы",
+  "author": "Фредрик Бакман",
+  "year": null,
+  "country": "Швеция",
+  "genres": [
+   "Современная проза",
+   "Рассказы и новеллы"
+  ],
+  "title_original": "",
+  "author_original": "Fredrik Backman",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "fredrikbackman|триновеллы",
+  "image": "https://i.pinimg.com/736x/dc/fb/14/dcfb14d4a05cedef38bda9ced27eddd5.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShx_DMd_u60TEGOgzG5eMvBAIqURF7PGpDXyjayQbD91GnkA/",
+   "https://www.pinterest.com/pin/e1_AfqPShzLeRPMKRtSefhQkFk50_OuwWb0XM-hUfSHg0O1DqdJV8qF/"
+  ],
+  "added": "Tue, 08 Dec 2026 11:00:21 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Дождь в Токио",
+  "author": "Ясмин Шакарами",
+  "year": null,
+  "country": "Германия",
+  "genres": [
+   "Современная проза",
+   "Современный любовный роман"
+  ],
+  "title_original": "",
+  "author_original": "Yasmin Shakarami",
+  "confidence": "low",
+  "rating": null,
+  "rating_count": 0,
+  "id": "yasminshakarami|дождьвтокио",
+  "image": "https://i.pinimg.com/736x/dc/fb/14/dcfb14d4a05cedef38bda9ced27eddd5.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShx_DMd_u60TEGOgzG5eMvBAIqURF7PGpDXyjayQbD91GnkA/",
+   "https://www.pinterest.com/pin/e1_AfqPShzLeRPMKRtSefhQkFk50_OuwWb0XM-hUfSHg0O1DqdJV8qF/"
+  ],
+  "added": "Tue, 08 Dec 2026 11:00:21 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Невидимый сценарий жизни",
+  "author": "?",
+  "year": null,
+  "country": "",
+  "genres": [
+   "Самооценка"
+  ],
+  "title_original": "",
+  "author_original": "",
+  "confidence": "low",
+  "rating": null,
+  "rating_count": 0,
+  "id": "|невидимыисценариижизни",
+  "image": "https://i.pinimg.com/736x/dc/fb/14/dcfb14d4a05cedef38bda9ced27eddd5.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShx_DMd_u60TEGOgzG5eMvBAIqURF7PGpDXyjayQbD91GnkA/",
+   "https://www.pinterest.com/pin/e1_AfqPShzLeRPMKRtSefhQkFk50_OuwWb0XM-hUfSHg0O1DqdJV8qF/"
+  ],
+  "added": "Tue, 08 Dec 2026 11:00:21 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Принцип бакена",
+  "author": "Екатерина Ро…",
+  "year": null,
+  "country": "Россия",
+  "genres": [
+   "Современная проза"
+  ],
+  "title_original": "",
+  "author_original": "",
+  "confidence": "low",
+  "rating": null,
+  "rating_count": 0,
+  "id": "екатеринаро|принципбакена",
+  "image": "https://i.pinimg.com/736x/2b/79/15/2b791564ba62eaf6a53a3fb52ba35776.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShx1MiteE1yd36_ntxeHwkh-yfu1DRuAJO6IgYHG5Aldypok/"
+  ],
+  "added": "Sat, 10 Oct 2026 12:40:00 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Опрокинутый мир",
+  "author": "Кристофер Прист",
+  "year": 1974,
+  "country": "Великобритания",
+  "genres": [
+   "Научная фантастика"
+  ],
+  "title_original": "Inverted World",
+  "author_original": "Christopher Priest",
+  "confidence": "high",
+  "rating": 3.7,
+  "rating_count": 10,
+  "id": "christopherpriest|invertedworld",
+  "image": "https://i.pinimg.com/736x/cc/43/51/cc4351697ae6dec12391f1ad40ed35c5.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShzRT3-VIvgQC40OJLuUufF-S0yjKJi3cyXpTPiboi-7NSw1/"
+  ],
+  "added": "Mon, 27 Apr 2026 18:30:50 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Двадцать четыре часа из жизни женщины",
+  "author": "Стефан Цвейг",
+  "year": 1927,
+  "country": "Австрия",
+  "genres": [
+   "Зарубежная классика",
+   "Рассказы и новеллы",
+   "Психологический роман"
+  ],
+  "title_original": "Vierundzwanzig Stunden aus dem Leben einer Frau",
+  "author_original": "Stefan Zweig",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "stefanzweig|vierundzwanzigstundenausdemlebeneinerfrau",
+  "image": "https://i.pinimg.com/736x/3b/54/87/3b54875688258c4bf8ac85e050655368.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShwyqZECFirPuovabB9QGr74FS9oyEqYaFiFi1XflIUEGpJh/"
+  ],
+  "added": "Tue, 21 Jul 2026 09:34:27 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Пристрастие к смерти",
+  "author": "Ф. Д. Джеймс",
+  "year": 1986,
+  "country": "Великобритания",
+  "genres": [
+   "Классический детектив",
+   "Полицейский процедурал"
+  ],
+  "title_original": "A Taste for Death",
+  "author_original": "P. D. James",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "pdjames|atastefordeath",
+  "image": "https://i.pinimg.com/736x/d1/a8/4f/d1a84ff0ede8d8d4a8620f4cfc9d3cb3.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShxa0rW_LX2ems8zEaYa0rjItoZYhQGAyelx9HaMjhvDqA7Y/"
+  ],
+  "added": "Thu, 08 Oct 2026 12:34:52 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Легенда о смерти",
+  "author": "Анатоль Ле Бра",
+  "year": 1893,
+  "country": "Франция",
+  "genres": [
+   "Мистика",
+   "Культурология"
+  ],
+  "title_original": "La Légende de la mort",
+  "author_original": "Anatole Le Braz",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "anatolelebraz|lalegendedelamort",
+  "image": "https://i.pinimg.com/736x/62/87/5f/62875fb42c72ac478b4b899dda46d4c3.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShzioj9drAXMD-vNA43PLFTBMDRhlRS7H-oMEJFRiYvAk8I7/"
+  ],
+  "added": "Mon, 16 Nov 2026 10:28:24 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Вчерашний мир. Воспоминания европейца",
+  "author": "Стефан Цвейг",
+  "year": 1942,
+  "country": "Австрия",
+  "genres": [
+   "Мемуары",
+   "История"
+  ],
+  "title_original": "Die Welt von Gestern",
+  "author_original": "Stefan Zweig",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "stefanzweig|dieweltvongestern",
+  "image": "https://i.pinimg.com/736x/39/5b/f0/395bf071b414f6d714199fcfcb052a7e.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShwHdywA8qOG3luo_vXOMi52Oq8hlMk3kicdJmmJUnrCuqhe/"
+  ],
+  "added": "Mon, 01 Jun 2026 15:52:36 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Хмель. Сказание о людях тайги",
+  "author": "Алексей Черкасов",
+  "year": 1963,
+  "country": "Россия",
+  "genres": [
+   "Семейная сага",
+   "Исторический роман"
+  ],
+  "title_original": "",
+  "author_original": "",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "алексеичеркасов|хмельсказаниеолюдяхтаиги",
+  "image": "https://i.pinimg.com/736x/f5/1d/d9/f51dd9f0b5da5fad8484ae11a5f88c3b.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShza5fsa1py2I7OsipEy8zMMeHeFgp4f-nxsXs8a6yq4n5Tn/"
+  ],
+  "added": "Sun, 17 May 2026 18:48:03 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Если однажды зимней ночью путник",
+  "author": "Итало Кальвино",
+  "year": 1979,
+  "country": "Италия",
+  "genres": [
+   "Зарубежная классика",
+   "Интеллектуальная проза"
+  ],
+  "title_original": "Se una notte d'inverno un viaggiatore",
+  "author_original": "Italo Calvino",
+  "confidence": "high",
+  "rating": 4.33,
+  "rating_count": 12,
+  "id": "italocalvino|seunanottedinvernounviaggiatore",
+  "image": "https://i.pinimg.com/736x/65/59/a0/6559a04e7bc6f5c877cf36c822f39cad.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShxFI003VuOId7r26beFJsVj2YquBPiUH1vFI-Qqj-p6iDvK/",
+   "https://www.pinterest.com/pin/e1_AfqPShzIBpd_LsrsiFz0QvGT3TsnsQv35AsTz10pJncUJpxhrlWA/"
+  ],
+  "added": "Mon, 07 Dec 2026 08:21:10 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Убийственные печеньки",
+  "author": "Джоанн Флюк",
+  "year": 2000,
+  "country": "США",
+  "genres": [
+   "Уютный детектив"
+  ],
+  "title_original": "Chocolate Chip Cookie Murder",
+  "author_original": "Joanne Fluke",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "joannefluke|chocolatechipcookiemurder",
+  "image": "https://i.pinimg.com/736x/d0/ee/4b/d0ee4b98986608fcb290bcd3dcb95fa1.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShxCRafC3ECqCopTB9z1RUYLIAc3M8QS6P7ACgdK2eZmFM44/"
+  ],
+  "added": "Sun, 08 Nov 2026 15:58:34 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Седьмая функция языка",
+  "author": "Лоран Бине",
+  "year": 2015,
+  "country": "Франция",
+  "genres": [
+   "Интеллектуальная проза",
+   "Иронический детектив"
+  ],
+  "title_original": "La Septième Fonction du langage",
+  "author_original": "Laurent Binet",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "laurentbinet|laseptiemefonctiondulangage",
+  "image": "https://i.pinimg.com/736x/82/b8/81/82b881da5d87e1ca9ed5e93c669915b6.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShzI-9as3snZKdUzaKWa95dMRfox4Mko1Pqyu5vuoeC5sYgd/"
+  ],
+  "added": "Thu, 12 Nov 2026 19:33:47 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Куросиво",
+  "author": "Рока Токутоми",
+  "year": 1903,
+  "country": "Япония",
+  "genres": [
+   "Зарубежная классика",
+   "Исторический роман"
+  ],
+  "title_original": "Kuroshio",
+  "author_original": "Tokutomi Roka",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "tokutomiroka|kuroshio",
+  "image": "https://i.pinimg.com/736x/9d/ae/d2/9daed26076c8c7c98b946c72ec7de92d.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShwW3iXxQxMP6ia114tdGEBqRE-vp4-_iL-UTpa1BsDn_i--/",
+   "https://www.pinterest.com/pin/e1_AfqPShygWI4pih4l2e7rda2fEr5wZAqrn7qtoS0pVLwWTrrJnJqb/"
+  ],
+  "added": "Sun, 06 Dec 2026 17:51:08 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Поцелуй вампира. Русская мистика",
+  "author": "Сборник (Олин, Даль, Тэффи, А. Толстой и др.)",
+  "year": null,
+  "country": "Россия",
+  "genres": [
+   "Мистика",
+   "Ужасы",
+   "Русская классика",
+   "Рассказы и новеллы"
+  ],
+  "title_original": "",
+  "author_original": "",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "сборниколиндальтэффиатолстоиидр|поцелуивампирарусскаямистика",
+  "image": "https://i.pinimg.com/736x/d1/46/c8/d146c840f87435fbd937198f5fb52bcc.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShwqwxD2GCvWvLAGXzx29lvf8uluxL_ryr-PhMzvPV_wGIrO/"
+  ],
+  "added": "Wed, 29 Jul 2026 08:33:11 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Когда мы перестали понимать мир",
+  "author": "Бенхамин Лабатут",
+  "year": 2020,
+  "country": "Чили",
+  "genres": [
+   "Интеллектуальная проза",
+   "Физика и космос",
+   "Рассказы и новеллы"
+  ],
+  "title_original": "Un verdor terrible",
+  "author_original": "Benjamín Labatut",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "benjaminlabatut|unverdorterrible",
+  "image": "https://i.pinimg.com/736x/f1/2f/b3/f12fb39c25cbd19f51d90a45c94f932f.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShxF1cvBkNSi0U2oRWKcXueTPpvP3IsfTKFdmB2M92TxgGSF/"
+  ],
+  "added": "Tue, 04 Aug 2026 08:23:25 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Книжная кондитерская во Франции",
+  "author": "Селин Годель",
+  "year": null,
+  "country": "",
+  "genres": [
+   "Уютная проза",
+   "Современный любовный роман"
+  ],
+  "title_original": "",
+  "author_original": "",
+  "confidence": "low",
+  "rating": null,
+  "rating_count": 0,
+  "id": "селингодель|книжнаякондитерскаявофранции",
+  "image": "https://i.pinimg.com/736x/54/85/a7/5485a7513c0eabe453165d63cf160367.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShxHR8Rm2yXMToCdrR-sOaimwabaw6dGzMMj8iqavaBLV_BJ/"
+  ],
+  "added": "Sat, 17 Oct 2026 15:55:25 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Женщина-левша. Нет желаний — нет счастья. Дон Жуан",
+  "author": "Петер Хандке",
+  "year": 1976,
+  "country": "Австрия",
+  "genres": [
+   "Современная проза",
+   "Рассказы и новеллы",
+   "Интеллектуальная проза"
+  ],
+  "title_original": "Die linkshändige Frau",
+  "author_original": "Peter Handke",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "peterhandke|dielinkshandigefrau",
+  "image": "https://i.pinimg.com/736x/53/42/79/534279d3540146c8cea150021639ed9f.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShxq4JqULqdqY__9n4hKOoBdVISGBLbfA69Gb6aC8M9FQCwj/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:15:58 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Стая",
+  "author": "Франк Шетцинг",
+  "year": 2004,
+  "country": "Германия",
+  "genres": [
+   "Научная фантастика",
+   "Триллер"
+  ],
+  "title_original": "Der Schwarm",
+  "author_original": "Frank Schätzing",
+  "confidence": "high",
+  "rating": 4.0,
+  "rating_count": 15,
+  "id": "frankschatzing|derschwarm",
+  "image": "https://i.pinimg.com/736x/85/61/56/85615613fca2658fb64bfddae57b11b8.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShyovWDBrxscVJ9TNf3L5QDlR9xDDflf9kgtQ2CGtUeqeZa-/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:16:01 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Фактор кролика",
+  "author": "Антти Тууманен",
+  "year": 2016,
+  "country": "Финляндия",
+  "genres": [
+   "Иронический детектив",
+   "Сатира и юмор"
+  ],
+  "title_original": "Jäniskerroin",
+  "author_original": "Antti Tuomainen",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "anttituomainen|janiskerroin",
+  "image": "https://i.pinimg.com/736x/57/65/ac/5765ac64aa02255c3f86adb19bbf26a2.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShxbhzvBdN2GPPhexJirsd5pxOU5jCj3RlErPUE9hkoqzl0m/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:15:40 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Парадокс лося",
+  "author": "Антти Тууманен",
+  "year": 2020,
+  "country": "Финляндия",
+  "genres": [
+   "Иронический детектив",
+   "Сатира и юмор"
+  ],
+  "title_original": "Hirvikaava",
+  "author_original": "Antti Tuomainen",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "anttituomainen|hirvikaava",
+  "image": "https://i.pinimg.com/736x/57/65/ac/5765ac64aa02255c3f86adb19bbf26a2.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShxbhzvBdN2GPPhexJirsd5pxOU5jCj3RlErPUE9hkoqzl0m/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:15:40 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Теория бобра",
+  "author": "Антти Тууманен",
+  "year": 2021,
+  "country": "Финляндия",
+  "genres": [
+   "Иронический детектив",
+   "Сатира и юмор"
+  ],
+  "title_original": "Majavateoria",
+  "author_original": "Antti Tuomainen",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "anttituomainen|majavateoria",
+  "image": "https://i.pinimg.com/736x/57/65/ac/5765ac64aa02255c3f86adb19bbf26a2.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShxbhzvBdN2GPPhexJirsd5pxOU5jCj3RlErPUE9hkoqzl0m/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:15:40 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Я — посланник",
+  "author": "Маркус Зусак",
+  "year": 2002,
+  "country": "Австралия",
+  "genres": [
+   "Современная проза",
+   "Подростковая (YA)"
+  ],
+  "title_original": "I Am the Messenger",
+  "author_original": "Markus Zusak",
+  "confidence": "high",
+  "rating": 4.36,
+  "rating_count": 11,
+  "id": "markuszusak|iamthemessenger",
+  "image": "https://i.pinimg.com/736x/9b/f2/80/9bf28094d8764d3ddd1a515929fadc46.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShxcu7fC9R2BHMCciBRFNMt5dZqLjS4y-wEzXyjnD9GAn3Dh/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:16:04 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Прусская невеста",
+  "author": "Юрий Буйда",
+  "year": 1998,
+  "country": "Россия",
+  "genres": [
+   "Современная проза",
+   "Рассказы и новеллы",
+   "Магический реализм"
+  ],
+  "title_original": "",
+  "author_original": "",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "юриибуида|прусскаяневеста",
+  "image": "https://i.pinimg.com/736x/ff/0b/ed/ff0bed3350e771837937aa6d247ab917.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShwEYmsD3UKO_2X8nMNyqtCNgscT6aGpPbpmt70FiQ50vlui/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:15:54 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Ученица. Предать, чтобы обрести себя",
+  "author": "Тара Вестовер",
+  "year": 2018,
+  "country": "США",
+  "genres": [
+   "Мемуары",
+   "Роман взросления"
+  ],
+  "title_original": "Educated",
+  "author_original": "Tara Westover",
+  "confidence": "high",
+  "rating": 4.46,
+  "rating_count": 24,
+  "id": "tarawestover|educated",
+  "image": "https://i.pinimg.com/736x/03/56/55/0356556ef2ab3f2b4512660764b44334.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShx6BOHvC8A_tSORYVqqicBVarC4b9sdFxeZC8YnMyjbBnYM/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:15:33 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Полуночно-синий",
+  "author": "Симоне ван дер Влюхт",
+  "year": 2021,
+  "country": "Нидерланды",
+  "genres": [
+   "Исторический роман"
+  ],
+  "title_original": "Het lied van ooit",
+  "author_original": "Simone van der Vlugt",
+  "confidence": "low",
+  "rating": null,
+  "rating_count": 0,
+  "id": "simonevandervlugt|hetliedvanooit",
+  "image": "https://i.pinimg.com/736x/f8/e7/e0/f8e7e05647de4cb4d081343b1f6d266e.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShwBO96xfOSV7fX6cAqxPnOy-0RkZfWavkR2lcOi1Bc9m1UO/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:16:11 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Когда спящий проснётся",
+  "author": "Герберт Уэллс",
+  "year": 1899,
+  "country": "Великобритания",
+  "genres": [
+   "Научная фантастика",
+   "Антиутопия",
+   "Зарубежная классика"
+  ],
+  "title_original": "When the Sleeper Wakes",
+  "author_original": "H. G. Wells",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "hgwells|whenthesleeperwakes",
+  "image": "https://i.pinimg.com/736x/4d/39/37/4d393730af1568c4d99063438754bdb1.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShwmss5kSNYaGED0gAH8cCyd8mbClkPG0xtZq0wcuObWZMsl/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:16:21 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Смерть — дело одинокое",
+  "author": "Рэй Брэдбери",
+  "year": 1985,
+  "country": "США",
+  "genres": [
+   "Нуар",
+   "Классический детектив"
+  ],
+  "title_original": "Death Is a Lonely Business",
+  "author_original": "Ray Bradbury",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "raybradbury|deathisalonelybusiness",
+  "image": "https://i.pinimg.com/736x/8f/1a/9f/8f1a9f90b4a0e599a31186e3e8985471.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShyQTnK8qd1oySWT2jEHMMdF0sK8Al_ZkgxgC9ar7clMAQWv/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:16:18 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Курьер",
+  "author": "Ху Аньянь",
+  "year": 2023,
+  "country": "Китай",
+  "genres": [
+   "Мемуары",
+   "Политика и общество"
+  ],
+  "title_original": "",
+  "author_original": "Hu Anyan",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "huanyan|курьер",
+  "image": "https://i.pinimg.com/736x/1b/5c/06/1b5c062c4c46d05bf0587eba36e82ae7.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShwds-JaGypQvjs2fWl-0Mc_KikvpWtw2axctfDUUXj1LHaC/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:16:25 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Как-то лошадь входит в бар",
+  "author": "Давид Гроссман",
+  "year": 2014,
+  "country": "Израиль",
+  "genres": [
+   "Современная проза",
+   "Психологический роман"
+  ],
+  "title_original": "A Horse Walks into a Bar",
+  "author_original": "David Grossman",
+  "confidence": "high",
+  "rating": 3.4,
+  "rating_count": 5,
+  "id": "davidgrossman|ahorsewalksintoabar",
+  "image": "https://i.pinimg.com/736x/d0/93/cc/d093ccfe093962aa3dfaf2d86175b082.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShxb5mBRh6HbFNiMkIrr4IDL78t-7f9UN17Dg4xuqSNpPCCl/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:16:15 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Таинственный писатель",
+  "author": "Сулари Джентилл",
+  "year": 2023,
+  "country": "Австралия",
+  "genres": [
+   "Психологический триллер"
+  ],
+  "title_original": "The Mystery Writer",
+  "author_original": "Sulari Gentill",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "sularigentill|themysterywriter",
+  "image": "https://i.pinimg.com/736x/d2/53/0d/d2530dadab8369b23bd93491cb71e112.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShwvzedCJIBbG1cxGVwX-f1wqguI_4sScJnYfrMm70uDglHu/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:26:03 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "После потопа",
+  "author": "Кассандра Монтег",
+  "year": 2019,
+  "country": "США",
+  "genres": [
+   "Постапокалипсис",
+   "Приключения"
+  ],
+  "title_original": "After the Flood",
+  "author_original": "Kassandra Montag",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "kassandramontag|aftertheflood",
+  "image": "https://i.pinimg.com/736x/76/c3/24/76c3245861de362d6338eead3423d3c0.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShxQ2ybcKfAhlz56uO1hh_sqtbjIR6W2Zeid24U5Zda12yYz/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:25:58 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Арминута",
+  "author": "Донателла Ди Пьетрантонио",
+  "year": 2017,
+  "country": "Италия",
+  "genres": [
+   "Роман взросления",
+   "Современная проза"
+  ],
+  "title_original": "L'Arminuta",
+  "author_original": "Donatella Di Pietrantonio",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "donatelladipietrantonio|larminuta",
+  "image": "https://i.pinimg.com/736x/21/32/16/213216e1eb8e02376ebcfe81ded7c9a6.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShyDn07b2RE1_fn76lB-rtSq85kplfBN6_TR6bAshUEBgjIA/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:27:47 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Сирены Титана",
+  "author": "Курт Воннегут",
+  "year": 1959,
+  "country": "США",
+  "genres": [
+   "Научная фантастика",
+   "Сатира и юмор"
+  ],
+  "title_original": "The Sirens of Titan",
+  "author_original": "Kurt Vonnegut",
+  "confidence": "high",
+  "rating": 4.07,
+  "rating_count": 15,
+  "id": "kurtvonnegut|thesirensoftitan",
+  "image": "https://i.pinimg.com/736x/fb/f6/33/fbf6334255064dc62424e19aa113fad9.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShwZ9kla0pK0EOrPtTnoa4AYwZnR6rFRP6S6FoRYfr6HnO5a/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:27:32 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Остров доктора Моро. Первые люди на Луне",
+  "author": "Герберт Уэллс",
+  "year": 1896,
+  "country": "Великобритания",
+  "genres": [
+   "Научная фантастика",
+   "Зарубежная классика"
+  ],
+  "title_original": "The Island of Doctor Moreau",
+  "author_original": "H. G. Wells",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "hgwells|theislandofdoctormoreau",
+  "image": "https://i.pinimg.com/736x/bc/3b/02/bc3b02d40905a28c3c9aebe66a9c18df.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShyl5eAo4-BLJE1Ga3SULHzMJhQh9c17bzA68QThbrjbYCgc/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:27:35 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "И дольше века длится день",
+  "author": "Чингиз Айтматов",
+  "year": 1980,
+  "country": "Киргизия",
+  "genres": [
+   "Русская классика",
+   "Психологический роман",
+   "Научная фантастика"
+  ],
+  "title_original": "",
+  "author_original": "",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "чингизаитматов|идольшевекадлитсядень",
+  "image": "https://i.pinimg.com/736x/7d/b8/96/7db896dc491cd01140254d215191839a.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShxoqlF1JMf4i1tYK66NtcXRvzfUyCGqMlkTo9A3wZiWVNe0/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:27:56 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Жизнь, которую мы создали",
+  "author": "Бет Шапиро",
+  "year": 2021,
+  "country": "США",
+  "genres": [
+   "Биология и эволюция",
+   "Научно-популярное"
+  ],
+  "title_original": "Life as We Made It",
+  "author_original": "Beth Shapiro",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "bethshapiro|lifeaswemadeit",
+  "image": "https://i.pinimg.com/736x/aa/24/18/aa2418d14907d21b845708681d03e567.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShx1hISVAeTvdhn-596dQXgyvk4n1OVkSoxA3z6csH8oKdax/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:27:53 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Здесь никогда ничего не происходит",
+  "author": "Оливье Адан",
+  "year": null,
+  "country": "Франция",
+  "genres": [
+   "Современная проза"
+  ],
+  "title_original": "",
+  "author_original": "Olivier Adam",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "olivieradam|здесьникогданичегонепроисходит",
+  "image": "https://i.pinimg.com/736x/01/a8/6e/01a86e15d9cadb3d0ca455e3251f8be6.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShzESsCXcxt-XqAtVIgToMyCMUOxEw-0QGvvLGpSRIkC6jBF/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:27:38 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Планария",
+  "author": "Фумио Ямамото",
+  "year": 2005,
+  "country": "Япония",
+  "genres": [
+   "Рассказы и новеллы",
+   "Современная проза"
+  ],
+  "title_original": "Puranaria",
+  "author_original": "Fumio Yamamoto",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "fumioyamamoto|puranaria",
+  "image": "https://i.pinimg.com/736x/36/59/7a/36597abdb6a63d8af59fb157df53d448.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShx1w2i567Bg8JGwJsoDX2mWQtKPa76pb2idhKYkNfr0SzA4/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:27:44 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Саттри",
+  "author": "Кормак Маккарти",
+  "year": 1979,
+  "country": "США",
+  "genres": [
+   "Современная проза",
+   "Интеллектуальная проза"
+  ],
+  "title_original": "Suttree",
+  "author_original": "Cormac McCarthy",
+  "confidence": "high",
+  "rating": 4.33,
+  "rating_count": 9,
+  "id": "cormacmccarthy|suttree",
+  "image": "https://i.pinimg.com/736x/9d/a1/ec/9da1eca22b2cd3f4d1fcd4508bc4a28d.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShyKKPbSwYs5ob1664NyYseGj0s-ZeWEzitp3iSu4k-HcTPq/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:28:01 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Демонология нашего района",
+  "author": "Ирина Москвина",
+  "year": null,
+  "country": "Россия",
+  "genres": [
+   "Городское фэнтези",
+   "Мистика"
+  ],
+  "title_original": "",
+  "author_original": "",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "иринамосквина|демонологиянашегораиона",
+  "image": "https://i.pinimg.com/736x/3d/b5/63/3db5637ea477afbe4778e431d9471eda.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShzhxzJpCDy0W4QpqNHkkTJ4s7aCn9D0OXWy6L8UMQWjFJ4v/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:28:27 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Не только апельсины",
+  "author": "Дженет Уинтерсон",
+  "year": 1985,
+  "country": "Великобритания",
+  "genres": [
+   "Роман взросления",
+   "Зарубежная классика"
+  ],
+  "title_original": "Oranges Are Not the Only Fruit",
+  "author_original": "Jeanette Winterson",
+  "confidence": "high",
+  "rating": 3.64,
+  "rating_count": 11,
+  "id": "jeanettewinterson|orangesarenottheonlyfruit",
+  "image": "https://i.pinimg.com/736x/76/39/c2/7639c2573b5e67cdba76e4bc7bda24aa.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShydvyRntS544jx8GtiGaQCYBGPEa8SGaRD4Zm_Zc0__Rizr/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:28:05 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Вино, сыр… и убийство на десерт",
+  "author": "Энн Клэр",
+  "year": null,
+  "country": "США",
+  "genres": [
+   "Уютный детектив"
+  ],
+  "title_original": "",
+  "author_original": "Ann Claire",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "annclaire|виносыриубииствонадесерт",
+  "image": "https://i.pinimg.com/736x/b5/ff/ad/b5ffadfe6b3d3a338c35454b0356d344.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShy0Nwf48n0pttcjNFJ_k1zOkkzPB6YBXMZmYVoWNnryIm8D/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:28:08 GMT",
+  "source": "claude"
+ },
+ {
+  "title": "Нора Вебстер",
+  "author": "Колм Тойбин",
+  "year": 2014,
+  "country": "Ирландия",
+  "genres": [
+   "Современная проза",
+   "Психологический роман"
+  ],
+  "title_original": "Nora Webster",
+  "author_original": "Colm Tóibín",
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "colmtoibin|norawebster",
+  "image": "https://i.pinimg.com/736x/49/aa/c6/49aac62d18d08be0d55a2f926f11af7d.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShyOxy_VC-q3d98YhkMsOpUxBbvG9ZX_Ihv3HgfcSTMpL3-M/"
+  ],
+  "added": "Sun, 13 Dec 2026 14:28:39 GMT",
+  "source": "claude"
  }
 ]
