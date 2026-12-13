@@ -32,33 +32,24 @@
   .grp .subs { display:none; flex-wrap:wrap; gap:6px; padding:6px 0 4px 12px; }
   .grp.open .subs { display:flex; }
   .grp > .chip small { opacity:.7; }
-  main { padding:12px 14px 80px; display:grid; gap:12px; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); }
-  .card { display:flex; gap:12px; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:10px; }
-  .card img { width:84px; height:120px; object-fit:cover; border-radius:8px; flex:none; background:var(--line); }
-  .card.read { opacity:.6; }
-  /* compact list view without covers */
-  body.compact main { gap:0; }
-  body.compact .card { border-radius:0; border-width:0 0 1px; padding:8px 4px; background:none; position:relative; }
-  body.compact .card img { display:none; }
-  body.compact .info { flex-direction:row; flex-wrap:wrap; align-items:center; gap:2px 8px; }
-  body.compact .t { flex-basis:100%; padding-right:44px; }
-  body.compact .tags { flex-basis:100%; }
-  body.compact .tag { font-size:11px; }
-  body.compact .actions { position:absolute; right:4px; top:8px; margin:0; }
-  body.compact .actions a { display:none; }
-  body.compact .readbtn { width:34px; height:34px; padding:0; border-radius:50%; font-size:0; }
-  body.compact .readbtn::after { content:"○"; font-size:16px; }
-  body.compact .read .readbtn::after { content:"✓"; }
-  .info { flex:1; min-width:0; display:flex; flex-direction:column; gap:3px; }
-  .t { font-weight:600; }
-  .a, .meta { color:var(--muted); font-size:13px; }
-  .tags { display:flex; flex-wrap:wrap; gap:4px; }
-  .tag { font-size:12px; padding:1px 8px; border-radius:999px; background:var(--bg); border:1px solid var(--line); }
-  .actions { margin-top:auto; display:flex; gap:8px; align-items:center; }
-  .readbtn { padding:5px 10px; border-radius:8px; border:1px solid var(--line); background:var(--bg); cursor:pointer; }
-  .read .readbtn { background:var(--ok); border-color:var(--ok); color:#fff; }
-  .actions a { font-size:13px; color:var(--accent); }
-  .empty { grid-column:1/-1; text-align:center; color:var(--muted); padding:40px 0; }
+  main { padding:0 0 60px; }
+  .wrap { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; min-width:640px; font-size:14px; }
+  th, td { text-align:left; vertical-align:top; padding:8px 6px; border-bottom:1px solid var(--line); }
+  th { position:sticky; top:0; background:var(--bg); font-size:12px; color:var(--muted); font-weight:600; cursor:pointer; white-space:nowrap; user-select:none; }
+  th.on { color:var(--accent); }
+  th:first-child, td:first-child { position:sticky; left:0; background:var(--bg); width:36px; padding-left:10px; }
+  td.t { font-weight:600; min-width:150px; }
+  td.t a { color:inherit; text-decoration:none; }
+  td.a { min-width:110px; }
+  td.n { white-space:nowrap; color:var(--muted); }
+  td.g { font-size:12px; color:var(--muted); min-width:150px; }
+  tr.read td { opacity:.5; }
+  tr.read td:first-child { opacity:1; }
+  .chk { width:24px; height:24px; border-radius:50%; border:1.5px solid var(--muted); background:none; cursor:pointer; padding:0; font-size:14px; line-height:1; color:#fff; }
+  tr.read .chk { background:var(--ok); border-color:var(--ok); }
+  .low { color:var(--muted); font-weight:400; }
+  .empty { text-align:center; color:var(--muted); padding:40px 0; }
   footer { padding:0 14px 30px; font-size:13px; color:var(--muted); display:flex; gap:12px; flex-wrap:wrap; }
   footer button { background:none; border:none; color:var(--accent); padding:0; cursor:pointer; text-decoration:underline; }
 </style>
@@ -72,7 +63,6 @@
     <button class="chip" data-read="unread">Не прочитанные</button>
     <button class="chip" data-read="read">Прочитанные</button>
     <button class="chip" id="more">Фильтры ▾</button>
-    <button class="chip" id="view">☰ Списком</button>
   </div>
   <div id="panel">
     <label>Жанры — нажмите группу, чтобы раскрыть; можно выбрать несколько</label>
@@ -83,14 +73,8 @@
       <div><label>Год от</label><input id="yFrom" type="number" inputmode="numeric" placeholder="напр. 2000"></div>
       <div><label>Год до</label><input id="yTo" type="number" inputmode="numeric"></div>
     </div>
-    <div class="two">
-      <div><label>Оценка от</label><select id="minR">
-        <option value="">любая</option><option>3</option><option>3.5</option><option>4</option><option>4.5</option></select></div>
-      <div><label>Сортировка</label><select id="sort">
-        <option value="added">Новые пины сверху</option><option value="rating">По оценке</option>
-        <option value="year">По году</option><option value="title">По названию</option>
-        <option value="random">Случайно</option></select></div>
-    </div>
+    <label>Оценка от</label><select id="minR">
+      <option value="">любая</option><option>3</option><option>3.5</option><option>4</option><option>4.5</option></select>
     <div class="row"><button class="chip" id="reset">Сбросить фильтры</button></div>
   </div>
 </header>
@@ -105,7 +89,8 @@
 const $ = s => document.querySelector(s);
 const READ_KEY = "books-read";
 let books = [], read = JSON.parse(localStorage.getItem(READ_KEY) || "{}");
-const st = { read:"all", genres:new Set() };
+const st = { read:"all", genres:new Set(), sort:"added", dir:-1 };
+const COLS = [["read","✓"],["title","Название"],["author","Автор"],["year","Год"],["country","Страна"],["genres","Жанры"],["rating","★"]];
 
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fill = (sel, vals) => sel.innerHTML = `<option value="">все</option>` +
@@ -144,30 +129,37 @@ function filtered() {
     (!st.genres.size || (b.genres || []).some(g => st.genres.has(g))) &&
     ((!$("#yFrom").value && !$("#yTo").value) || (b.year && b.year >= yFrom && b.year <= yTo)) &&
     (!minR || (b.rating && b.rating >= minR)));
-  const s = $("#sort").value;
-  const cmp = { added: (a, b) => (Date.parse(b.added) || 0) - (Date.parse(a.added) || 0),
-    rating: (a, b) => (b.rating || 0) - (a.rating || 0), year: (a, b) => (b.year || 0) - (a.year || 0),
-    title: (a, b) => a.title.localeCompare(b.title, "ru"), random: () => Math.random() - .5 }[s];
-  return out.sort(cmp);
+  const k = st.sort, d = st.dir;
+  const val = b => k === "read" ? (read[b.id] ? 1 : 0) : k === "added" ? (Date.parse(b.added) || 0)
+    : k === "genres" ? (b.genres || [])[0] || "" : b[k] ?? "";
+  return out.sort((a, b) => {
+    const x = val(a), y = val(b);
+    const empty = v => k !== "read" && (v === "" || v === 0);
+    if (empty(x) || empty(y)) return empty(x) - empty(y);  // books without the value go last
+    return d * (typeof x === "number" ? x - y : String(x).localeCompare(String(y), "ru"));
+  });
 }
 
 function render() {
   const list = filtered();
   $("#count").textContent = `${list.length} из ${books.length}`;
-  $("#list").innerHTML = list.length ? list.map(b => `
-    <article class="card ${read[b.id] ? "read" : ""}" data-id="${esc(b.id)}">
-      ${b.image ? `<img src="${esc(b.image)}" loading="lazy" alt="">` : ""}
-      <div class="info">
-        <div class="t">${esc(b.title)}</div>
-        <div class="a">${esc(b.author)}</div>
-        <div class="meta">${[b.year, b.country, b.rating ? "★ " + b.rating : ""].filter(Boolean).map(esc).join(" · ")}</div>
-        <div class="tags">${(b.genres || []).map(g => `<span class="tag">${esc(g)}</span>`).join("")}</div>
-        <div class="actions">
-          <button class="readbtn">${read[b.id] ? "✓ Прочитано" : "Прочитано?"}</button>
-          ${b.pins && b.pins.length ? `<a href="${esc(b.pins[0])}" target="_blank" rel="noopener">пин</a>` : ""}
-        </div>
-      </div>
-    </article>`).join("") : `<div class="empty">${books.length ? "Ничего не нашлось — попробуйте убрать фильтры" : "Книги ещё не загружены"}</div>`;
+  if (!list.length) {
+    $("#list").innerHTML = `<div class="empty">${books.length ? "Ничего не нашлось — попробуйте убрать фильтры" : "Книги ещё не загружены"}</div>`;
+    return;
+  }
+  const head = COLS.map(([k, t]) => `<th data-sort="${k}" class="${st.sort === k ? "on" : ""}">${t}${st.sort === k ? (st.dir > 0 ? " ↑" : " ↓") : ""}</th>`).join("");
+  const rows = list.map(b => {
+    const title = b.pins && b.pins.length ? `<a href="${esc(b.pins[0])}" target="_blank" rel="noopener">${esc(b.title)}</a>` : esc(b.title);
+    return `<tr class="${read[b.id] ? "read" : ""}" data-id="${esc(b.id)}">
+      <td><button class="chk" title="Прочитано">${read[b.id] ? "✓" : ""}</button></td>
+      <td class="t">${title}${b.confidence === "low" ? ' <span class="low" title="ИИ не уверен">?</span>' : ""}</td>
+      <td class="a">${esc(b.author)}</td>
+      <td class="n">${esc(b.year || "")}</td>
+      <td class="n">${esc(b.country || "")}</td>
+      <td class="g">${(b.genres || []).map(esc).join(", ")}</td>
+      <td class="n">${b.rating ? esc(b.rating.toFixed(1)) : ""}</td></tr>`;
+  }).join("");
+  $("#list").innerHTML = `<div class="wrap"><table><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 
 $("#readRow").addEventListener("click", e => {
@@ -176,9 +168,6 @@ $("#readRow").addEventListener("click", e => {
   document.querySelectorAll("[data-read]").forEach(x => x.classList.toggle("on", x === b));
   render();
 });
-const setView = c => { document.body.classList.toggle("compact", c); $("#view").textContent = c ? "▦ С обложками" : "☰ Списком"; localStorage.setItem("books-view", c ? "list" : "cards"); };
-setView(localStorage.getItem("books-view") === "list");
-$("#view").onclick = () => setView(!document.body.classList.contains("compact"));
 $("#more").onclick = () => $("#panel").classList.toggle("open");
 $("#genres").addEventListener("click", e => {
   const grp = e.target.closest("[data-grp]");
@@ -198,15 +187,21 @@ $("#genres").addEventListener("click", e => {
   st.genres.has(b.dataset.g) ? st.genres.delete(b.dataset.g) : st.genres.add(b.dataset.g);
   b.classList.toggle("on", st.genres.has(b.dataset.g)); render();
 });
-["#q", "#section", "#country", "#yFrom", "#yTo", "#minR", "#sort"].forEach(s => $(s).addEventListener("input", render));
+["#q", "#section", "#country", "#yFrom", "#yTo", "#minR"].forEach(s => $(s).addEventListener("input", render));
 $("#reset").onclick = () => {
   ["#q", "#section", "#country", "#yFrom", "#yTo", "#minR"].forEach(s => $(s).value = "");
   st.genres.clear(); document.querySelectorAll("[data-g],[data-grp]").forEach(x => x.classList.remove("on"));
   document.querySelectorAll(".grp").forEach(x => x.classList.remove("open")); render();
 };
 $("#list").addEventListener("click", e => {
-  if (!e.target.closest(".readbtn")) return;
-  const id = e.target.closest(".card").dataset.id;
+  const th = e.target.closest("th");
+  if (th) {  // tap a column header to sort by it, tap again to reverse
+    const k = th.dataset.sort;
+    st.dir = st.sort === k ? -st.dir : (k === "title" || k === "author" || k === "country" || k === "genres" ? 1 : -1);
+    st.sort = k; return render();
+  }
+  if (!e.target.closest(".chk")) return;
+  const id = e.target.closest("tr").dataset.id;
   read[id] ? delete read[id] : read[id] = new Date().toISOString();
   localStorage.setItem(READ_KEY, JSON.stringify(read)); render();
 });
