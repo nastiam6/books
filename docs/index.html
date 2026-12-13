@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Мои книги</title>
+<meta name="theme-color" content="#3b2a20">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.svg">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<style>
+  :root { --bg:#f7f2ec; --card:#fff; --ink:#2b211b; --muted:#7a6a5e; --accent:#8b4a2b; --line:#e6dcd2; --ok:#2f7a4a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1c1714; --card:#27201b; --ink:#f1e8df; --muted:#b0a092; --accent:#e09a6b; --line:#3a302a; --ok:#6cc48d; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.4 system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--ink); }
+  header { position:sticky; top:0; z-index:5; background:var(--bg); padding:12px 14px 8px; border-bottom:1px solid var(--line); padding-top:max(12px, env(safe-area-inset-top)); }
+  h1 { margin:0 0 8px; font-size:20px; display:flex; justify-content:space-between; align-items:center; }
+  h1 small { font-size:13px; font-weight:400; color:var(--muted); }
+  input, select, button { font:inherit; color:inherit; }
+  .search { width:100%; padding:9px 12px; border:1px solid var(--line); border-radius:10px; background:var(--card); }
+  .row { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+  .chip { flex:none; padding:5px 11px; border:1px solid var(--line); border-radius:999px; background:var(--card); cursor:pointer; white-space:nowrap; }
+  .chip.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  #panel { display:none; padding:10px 0 4px; }
+  #panel.open { display:block; }
+  #panel label { display:block; font-size:13px; color:var(--muted); margin:8px 0 4px; }
+  #panel select, #panel input[type=number] { width:100%; padding:8px; border:1px solid var(--line); border-radius:8px; background:var(--card); }
+  .two { display:flex; gap:8px; } .two > * { flex:1; }
+  .grp { margin-bottom:6px; }
+  .grp .subs { display:none; flex-wrap:wrap; gap:6px; padding:6px 0 4px 12px; }
+  .grp.open .subs { display:flex; }
+  .grp > .chip small { opacity:.7; }
+  main { padding:12px 14px 80px; display:grid; gap:12px; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); }
+  .card { display:flex; gap:12px; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:10px; }
+  .card img { width:84px; height:120px; object-fit:cover; border-radius:8px; flex:none; background:var(--line); }
+  .card.read { opacity:.6; }
+  /* compact list view without covers */
+  body.compact main { gap:0; }
+  body.compact .card { border-radius:0; border-width:0 0 1px; padding:8px 4px; background:none; position:relative; }
+  body.compact .card img { display:none; }
+  body.compact .info { flex-direction:row; flex-wrap:wrap; align-items:center; gap:2px 8px; }
+  body.compact .t { flex-basis:100%; padding-right:44px; }
+  body.compact .tags { flex-basis:100%; }
+  body.compact .tag { font-size:11px; }
+  body.compact .actions { position:absolute; right:4px; top:8px; margin:0; }
+  body.compact .actions a { display:none; }
+  body.compact .readbtn { width:34px; height:34px; padding:0; border-radius:50%; font-size:0; }
+  body.compact .readbtn::after { content:"○"; font-size:16px; }
+  body.compact .read .readbtn::after { content:"✓"; }
+  .info { flex:1; min-width:0; display:flex; flex-direction:column; gap:3px; }
+  .t { font-weight:600; }
+  .a, .meta { color:var(--muted); font-size:13px; }
+  .tags { display:flex; flex-wrap:wrap; gap:4px; }
+  .tag { font-size:12px; padding:1px 8px; border-radius:999px; background:var(--bg); border:1px solid var(--line); }
+  .actions { margin-top:auto; display:flex; gap:8px; align-items:center; }
+  .readbtn { padding:5px 10px; border-radius:8px; border:1px solid var(--line); background:var(--bg); cursor:pointer; }
+  .read .readbtn { background:var(--ok); border-color:var(--ok); color:#fff; }
+  .actions a { font-size:13px; color:var(--accent); }
+  .empty { grid-column:1/-1; text-align:center; color:var(--muted); padding:40px 0; }
+  footer { padding:0 14px 30px; font-size:13px; color:var(--muted); display:flex; gap:12px; flex-wrap:wrap; }
+  footer button { background:none; border:none; color:var(--accent); padding:0; cursor:pointer; text-decoration:underline; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Мои книги <small id="count"></small></h1>
+  <input class="search" id="q" type="search" placeholder="Поиск: название или автор">
+  <div class="row" id="readRow">
+    <button class="chip on" data-read="all">Все</button>
+    <button class="chip" data-read="unread">Не прочитанные</button>
+    <button class="chip" data-read="read">Прочитанные</button>
+    <button class="chip" id="more">Фильтры ▾</button>
+    <button class="chip" id="view">☰ Списком</button>
+  </div>
+  <div id="panel">
+    <label>Жанры — нажмите группу, чтобы раскрыть; можно выбрать несколько</label>
+    <div id="genres"></div>
+    <div id="secBox"><label>Раздел доски</label><select id="section"></select></div>
+    <label>Страна автора</label><select id="country"></select>
+    <div class="two">
+      <div><label>Год от</label><input id="yFrom" type="number" inputmode="numeric" placeholder="напр. 2000"></div>
+      <div><label>Год до</label><input id="yTo" type="number" inputmode="numeric"></div>
+    </div>
+    <div class="two">
+      <div><label>Оценка от</label><select id="minR">
+        <option value="">любая</option><option>3</option><option>3.5</option><option>4</option><option>4.5</option></select></div>
+      <div><label>Сортировка</label><select id="sort">
+        <option value="added">Новые пины сверху</option><option value="rating">По оценке</option>
+        <option value="year">По году</option><option value="title">По названию</option>
+        <option value="random">Случайно</option></select></div>
+    </div>
+    <div class="row"><button class="chip" id="reset">Сбросить фильтры</button></div>
+  </div>
+</header>
+<main id="list"></main>
+<footer>
+  <span id="updated"></span>
+  <button id="export">Сохранить отметки в файл</button>
+  <button id="import">Загрузить отметки из файла</button>
+  <input type="file" id="file" accept=".json" hidden>
+</footer>
+<script>
+const $ = s => document.querySelector(s);
+const READ_KEY = "books-read";
+let books = [], read = JSON.parse(localStorage.getItem(READ_KEY) || "{}");
+const st = { read:"all", genres:new Set() };
+
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fill = (sel, vals) => sel.innerHTML = `<option value="">все</option>` +
+  vals.map(v => `<option>${esc(v)}</option>`).join("");
+const uniq = key => [...new Set(books.map(b => b[key]).filter(Boolean))].sort((a, b) => a.localeCompare(b, "ru"));
+
+async function load() {
+  const r = await fetch("books.json?" + Date.now()).catch(() => null);
+  books = r && r.ok ? await r.json() : [];
+  const last = books.map(b => Date.parse(b.added) || 0).reduce((a, b) => Math.max(a, b), 0);
+  $("#updated").textContent = books.length ? `Книг в базе: ${books.length}` + (last ? ` · последний пин: ${new Date(last).toLocaleDateString("ru")}` : "") : "";
+  fill($("#country"), uniq("country"));
+  fill($("#section"), uniq("section"));
+  $("#secBox").hidden = !uniq("section").length;
+  // genre groups from genres.json, showing only genres that occur in the books
+  const groups = await fetch("genres.json").then(r => r.json()).catch(() => ({}));
+  const used = new Set(books.flatMap(b => b.genres || []));
+  const n = g => books.filter(b => (b.genres || []).includes(g)).length;
+  $("#genres").innerHTML = Object.entries(groups).map(([grp, subs]) => {
+    subs = subs.filter(g => used.has(g)); if (!subs.length) return "";
+    const total = books.filter(b => (b.genres || []).some(g => subs.includes(g))).length;
+    return `<div class="grp"><button class="chip" data-grp="${esc(grp)}" data-subs="${esc(subs.join("|"))}">${esc(grp)} <small>${total}</small></button>
+      <div class="subs">${subs.map(g => `<button class="chip" data-g="${esc(g)}">${esc(g)} <small>${n(g)}</small></button>`).join("")}</div></div>`;
+  }).join("");
+  render();
+}
+
+function filtered() {
+  const q = $("#q").value.trim().toLowerCase();
+  const country = $("#country").value, section = $("#section").value;
+  const yFrom = +$("#yFrom").value || 0, yTo = +$("#yTo").value || 9999, minR = +$("#minR").value || 0;
+  let out = books.filter(b =>
+    (st.read === "all" || (st.read === "read") === !!read[b.id]) &&
+    (!q || `${b.title} ${b.title_original} ${b.author} ${b.author_original}`.toLowerCase().includes(q)) &&
+    (!country || b.country === country) && (!section || b.section === section) &&
+    (!st.genres.size || (b.genres || []).some(g => st.genres.has(g))) &&
+    ((!$("#yFrom").value && !$("#yTo").value) || (b.year && b.year >= yFrom && b.year <= yTo)) &&
+    (!minR || (b.rating && b.rating >= minR)));
+  const s = $("#sort").value;
+  const cmp = { added: (a, b) => (Date.parse(b.added) || 0) - (Date.parse(a.added) || 0),
+    rating: (a, b) => (b.rating || 0) - (a.rating || 0), year: (a, b) => (b.year || 0) - (a.year || 0),
+    title: (a, b) => a.title.localeCompare(b.title, "ru"), random: () => Math.random() - .5 }[s];
+  return out.sort(cmp);
+}
+
+function render() {
+  const list = filtered();
+  $("#count").textContent = `${list.length} из ${books.length}`;
+  $("#list").innerHTML = list.length ? list.map(b => `
+    <article class="card ${read[b.id] ? "read" : ""}" data-id="${esc(b.id)}">
+      ${b.image ? `<img src="${esc(b.image)}" loading="lazy" alt="">` : ""}
+      <div class="info">
+        <div class="t">${esc(b.title)}</div>
+        <div class="a">${esc(b.author)}</div>
+        <div class="meta">${[b.year, b.country, b.rating ? "★ " + b.rating : ""].filter(Boolean).map(esc).join(" · ")}</div>
+        <div class="tags">${(b.genres || []).map(g => `<span class="tag">${esc(g)}</span>`).join("")}</div>
+        <div class="actions">
+          <button class="readbtn">${read[b.id] ? "✓ Прочитано" : "Прочитано?"}</button>
+          ${b.pins && b.pins.length ? `<a href="${esc(b.pins[0])}" target="_blank" rel="noopener">пин</a>` : ""}
+        </div>
+      </div>
+    </article>`).join("") : `<div class="empty">${books.length ? "Ничего не нашлось — попробуйте убрать фильтры" : "Книги ещё не загружены"}</div>`;
+}
+
+$("#readRow").addEventListener("click", e => {
+  const b = e.target.closest("[data-read]"); if (!b) return;
+  st.read = b.dataset.read;
+  document.querySelectorAll("[data-read]").forEach(x => x.classList.toggle("on", x === b));
+  render();
+});
+const setView = c => { document.body.classList.toggle("compact", c); $("#view").textContent = c ? "▦ С обложками" : "☰ Списком"; localStorage.setItem("books-view", c ? "list" : "cards"); };
+setView(localStorage.getItem("books-view") === "list");
+$("#view").onclick = () => setView(!document.body.classList.contains("compact"));
+$("#more").onclick = () => $("#panel").classList.toggle("open");
+$("#genres").addEventListener("click", e => {
+  const grp = e.target.closest("[data-grp]");
+  if (grp) {  // 1st tap: open the group and select all of it; tap again: clear it and close
+    const box = grp.parentElement, subs = grp.dataset.subs.split("|"), on = !grp.classList.contains("on");
+    grp.classList.toggle("on", on); box.classList.toggle("open", on);
+    subs.forEach(g => on ? st.genres.add(g) : st.genres.delete(g));
+    box.querySelectorAll("[data-g]").forEach(x => x.classList.toggle("on", on));
+    return render();
+  }
+  const b = e.target.closest("[data-g]"); if (!b) return;
+  const box = b.closest(".grp");
+  if (box.querySelector("[data-grp]").classList.contains("on") && [...box.querySelectorAll("[data-g]")].every(x => x.classList.contains("on"))) {
+    // whole group was selected: a tap on one genre narrows to just that genre
+    box.querySelectorAll("[data-g]").forEach(x => { x.classList.remove("on"); st.genres.delete(x.dataset.g); });
+  }
+  st.genres.has(b.dataset.g) ? st.genres.delete(b.dataset.g) : st.genres.add(b.dataset.g);
+  b.classList.toggle("on", st.genres.has(b.dataset.g)); render();
+});
+["#q", "#section", "#country", "#yFrom", "#yTo", "#minR", "#sort"].forEach(s => $(s).addEventListener("input", render));
+$("#reset").onclick = () => {
+  ["#q", "#section", "#country", "#yFrom", "#yTo", "#minR"].forEach(s => $(s).value = "");
+  st.genres.clear(); document.querySelectorAll("[data-g],[data-grp]").forEach(x => x.classList.remove("on"));
+  document.querySelectorAll(".grp").forEach(x => x.classList.remove("open")); render();
+};
+$("#list").addEventListener("click", e => {
+  if (!e.target.closest(".readbtn")) return;
+  const id = e.target.closest(".card").dataset.id;
+  read[id] ? delete read[id] : read[id] = new Date().toISOString();
+  localStorage.setItem(READ_KEY, JSON.stringify(read)); render();
+});
+$("#export").onclick = () => {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(read)], { type:"application/json" }));
+  a.download = "prochitano.json"; a.click();
+};
+$("#import").onclick = () => $("#file").click();
+$("#file").onchange = async e => {
+  const f = e.target.files[0]; if (!f) return;
+  read = { ...read, ...JSON.parse(await f.text()) };
+  localStorage.setItem(READ_KEY, JSON.stringify(read)); render();
+};
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+load();
+</script>
+</body>
+</html>

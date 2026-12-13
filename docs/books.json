@@ -1,0 +1,984 @@
+[
+ {
+  "title": "Абсолютная любовь",
+  "title_original": "Self-Care for the Real World",
+  "author": "Надя Нараин, Катя Нараин Филипс",
+  "author_original": "Nadia Narain, Katia Narain Phillips",
+  "year": 2017,
+  "country": "Великобритания",
+  "genres": [
+   "Самооценка",
+   "Осознанность"
+  ],
+  "confidence": "low",
+  "rating": null,
+  "rating_count": 0,
+  "id": "nadianarainkatianarainphillips|selfcarefortherealworld",
+  "image": "https://i.pinimg.com/736x/a5/c6/16/a5c6163715cc1fe11697ac40b7530d2d.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShy3eUuRjGdCzgJjNxjTO3ntCrS1ZQrQhhVaobIggY_W5IPu/"
+  ],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Тайны нашего бессознательного",
+  "title_original": "Тайны нашего бессознательного",
+  "author": "Андрей Россохин",
+  "author_original": "Андрей Россохин",
+  "year": 2021,
+  "country": "Россия",
+  "genres": [
+   "Психоанализ",
+   "Психотерапия и методы"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "андреироссохин|таинынашегобессознательного",
+  "image": "covers/7aa0ed84105f.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "А я тебя «нет»",
+  "title_original": "Rejection Proof",
+  "author": "Джиа Джианг",
+  "author_original": "Jia Jiang",
+  "year": 2015,
+  "country": "США",
+  "genres": [
+   "Общение и влияние",
+   "Самооценка",
+   "Мотивация и цели"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "никанабокова|аятебянет",
+  "image": "covers/73b3c9f1a7e0.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Верховный алгоритм. Как машинное обучение изменит наш мир",
+  "title_original": "The Master Algorithm",
+  "author": "Педро Домингос",
+  "author_original": "Pedro Domingos",
+  "year": 2015,
+  "country": "США",
+  "genres": [
+   "Технологии и ИИ",
+   "Научно-популярное"
+  ],
+  "confidence": "high",
+  "rating": 3.0,
+  "rating_count": 9,
+  "id": "pedrodomingos|themasteralgorithm",
+  "image": "covers/dc0cc8f4c0b2.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Тайные учения от каббалы до масонского символизма",
+  "title_original": "The Secret Teachings of All Ages",
+  "author": "Мэнли П. Холл",
+  "author_original": "Manly P. Hall",
+  "year": 1928,
+  "country": "США",
+  "genres": [
+   "Эзотерика и символизм",
+   "Философия"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "manlyphall|thesecretteachingsofallages",
+  "image": "covers/dea69e7daaa5.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Ловушка счастья",
+  "title_original": "The Happiness Trap",
+  "author": "Расс Хэррис",
+  "author_original": "Russ Harris",
+  "year": 2007,
+  "country": "Австралия",
+  "genres": [
+   "Психотерапия и методы",
+   "Тревога и депрессия"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "russharris|thehappinesstrap",
+  "image": "covers/3e52cabe5820.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Очарование женственности",
+  "title_original": "Fascinating Womanhood",
+  "author": "Хелен Анделин",
+  "author_original": "Helen Andelin",
+  "year": 1963,
+  "country": "США",
+  "genres": [
+   "Отношения и любовь",
+   "Социальная психология"
+  ],
+  "confidence": "high",
+  "rating": 4.67,
+  "rating_count": 6,
+  "id": "helenandelin|fascinatingwomanhood",
+  "image": "covers/033ac6dec2f6.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Paleo Life. Мудрые привычки счастливого человека",
+  "title_original": "Paleo Life",
+  "author": "Клэр Фоджес",
+  "author_original": "Clare Foges",
+  "year": 2018,
+  "country": "Великобритания",
+  "genres": [
+   "Привычки и продуктивность",
+   "Здоровье и тело"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "clarefoges|paleolife",
+  "image": "covers/a3c0b6824eb3.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Упорство. Как развить в себе главное качество успешных людей",
+  "title_original": "Grit: The Power of Passion and Perseverance",
+  "author": "Ангела Дакворт",
+  "author_original": "Angela Duckworth",
+  "year": 2016,
+  "country": "США",
+  "genres": [
+   "Мотивация и цели",
+   "Привычки и продуктивность",
+   "Социальная психология"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "angeladuckworth|gritthepowerofpassionandperseverance",
+  "image": "covers/efb8bb6c4e9f.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Депрессивная болезнь: проклятие сильных",
+  "title_original": "Depressive Illness: The Curse of the Strong",
+  "author": "Тим Кантофер",
+  "author_original": "Tim Cantopher",
+  "year": 1996,
+  "country": "Великобритания",
+  "genres": [
+   "Тревога и депрессия",
+   "Психотерапия и методы"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "timcantopher|depressiveillnessthecurseofthestrong",
+  "image": "covers/5a664e2d20b5.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Когда тело говорит «нет»",
+  "title_original": "When the Body Says No",
+  "author": "Габор Матэ",
+  "author_original": "Gabor Maté",
+  "year": 2003,
+  "country": "Канада",
+  "genres": [
+   "Здоровье и тело",
+   "Медицина",
+   "Психотерапия и методы"
+  ],
+  "confidence": "high",
+  "rating": 3.6,
+  "rating_count": 5,
+  "id": "gabormate|whenthebodysaysno",
+  "image": "covers/e8b1e4b73ac2.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Когда жизнь сбивает с ног",
+  "title_original": "The Reality Slap",
+  "author": "Расс Хэррис",
+  "author_original": "Russ Harris",
+  "year": 2011,
+  "country": "Австралия",
+  "genres": [
+   "Психотерапия и методы",
+   "Тревога и депрессия",
+   "Осознанность"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "russharris|therealityslap",
+  "image": "covers/6ee03aeb2787.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Гипотеза счастья",
+  "title_original": "The Happiness Hypothesis",
+  "author": "Джонатан Хайдт",
+  "author_original": "Jonathan Haidt",
+  "year": 2006,
+  "country": "США",
+  "genres": [
+   "Социальная психология",
+   "Философия",
+   "Научно-популярное"
+  ],
+  "confidence": "high",
+  "rating": 4.3,
+  "rating_count": 20,
+  "id": "jonathanhaidt|thehappinesshypothesis",
+  "image": "covers/fb159ebda912.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Космос",
+  "title_original": "Cosmos",
+  "author": "Карл Саган",
+  "author_original": "Carl Sagan",
+  "year": 1980,
+  "country": "США",
+  "genres": [
+   "Физика и космос",
+   "Научно-популярное"
+  ],
+  "confidence": "high",
+  "rating": 4.62,
+  "rating_count": 29,
+  "id": "carlsagan|cosmos",
+  "image": "covers/2a0a5c44dc45.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Быть собой. Новая теория сознания",
+  "title_original": "Being You: A New Science of Consciousness",
+  "author": "Анил Сет",
+  "author_original": "Anil Seth",
+  "year": 2021,
+  "country": "Великобритания",
+  "genres": [
+   "Мозг и нейронауки",
+   "Философия",
+   "Научно-популярное"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "anilseth|beingyouanewscienceofconsciousness",
+  "image": "covers/b50cf6ef2739.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Масса и власть",
+  "title_original": "Masse und Macht",
+  "author": "Элиас Канетти",
+  "author_original": "Elias Canetti",
+  "year": 1960,
+  "country": "Австрия",
+  "genres": [
+   "Социальная психология",
+   "Политика и общество",
+   "Философия",
+   "Культурология"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "eliascanetti|masseundmacht",
+  "image": "covers/336827110b61.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Внутри и вне помойного ведра",
+  "title_original": "In and Out the Garbage Pail",
+  "author": "Фриц Перлз",
+  "author_original": "Fritz Perls",
+  "year": 1969,
+  "country": "США",
+  "genres": [
+   "Психотерапия и методы",
+   "Мемуары"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "fritzperls|inandoutthegarbagepail",
+  "image": "covers/57c74c742644.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Человек в поисках смысла",
+  "title_original": "...trotzdem Ja zum Leben sagen: Ein Psychologe erlebt das Konzentrationslager",
+  "author": "Виктор Франкл",
+  "author_original": "Viktor Frankl",
+  "year": 1946,
+  "country": "Австрия",
+  "genres": [
+   "Психотерапия и методы",
+   "Философия",
+   "Мемуары"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "viktorfrankl|trotzdemjazumlebensageneinpsychologeerlebtdaskonzentrationslager",
+  "image": "covers/b971f2462c55.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Жизнь и ее модели",
+  "title_original": "The Science of Living",
+  "author": "Альфред Адлер",
+  "author_original": "Alfred Adler",
+  "year": 1929,
+  "country": "Австрия",
+  "genres": [
+   "Психоанализ",
+   "Психотерапия и методы"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "alfredadler|thescienceofliving",
+  "image": "covers/6fd11f80b6c9.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Пропаганда",
+  "title_original": "Propaganda",
+  "author": "Эдвард Бернейс",
+  "author_original": "Edward Bernays",
+  "year": 1928,
+  "country": "США",
+  "genres": [
+   "Маркетинг и реклама",
+   "Общение и влияние",
+   "Социальная психология",
+   "Политика и общество"
+  ],
+  "confidence": "high",
+  "rating": 3.9,
+  "rating_count": 10,
+  "id": "edwardbernays|propaganda",
+  "image": "covers/8656a35ea46f.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Недодали",
+  "title_original": "Недодали",
+  "author": "Анна Ященко",
+  "author_original": "Анна Ященко",
+  "year": 2021,
+  "country": "Россия",
+  "genres": [
+   "Травма и детство",
+   "Самооценка",
+   "Психотерапия и методы"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "аннаященко|недодали",
+  "image": "covers/a5645d48b465.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Безумие толпы",
+  "title_original": "The Madness of Crowds: Gender, Race and Identity",
+  "author": "Дуглас Мюррей",
+  "author_original": "Douglas Murray",
+  "year": 2019,
+  "country": "Великобритания",
+  "genres": [
+   "Политика и общество",
+   "Социальная психология",
+   "Культурология"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "douglasmurray|themadnessofcrowdsgenderraceandidentity",
+  "image": "covers/44a05a2b9628.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Карта культурных различий",
+  "title_original": "The Culture Map",
+  "author": "Эрин Мейер",
+  "author_original": "Erin Meyer",
+  "year": 2014,
+  "country": "США",
+  "genres": [
+   "Культурология",
+   "Общение и влияние",
+   "Социальная психология",
+   "Бизнес и стартапы"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "erinmeyer|theculturemap",
+  "image": "covers/95935a145884.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Синдром отложенной жизни",
+  "title_original": "Синдром отложенной жизни",
+  "author": "Николай Волк",
+  "author_original": "Николай Волк",
+  "year": 2021,
+  "country": "Россия",
+  "genres": [
+   "Мотивация и цели",
+   "Привычки и продуктивность"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "николаиволк|синдромотложенноижизни",
+  "image": "covers/25c89be0d5a7.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Почему у зебр не бывает инфаркта",
+  "title_original": "Why Zebras Don't Get Ulcers",
+  "author": "Роберт Сапольски",
+  "author_original": "Robert Sapolsky",
+  "year": 1994,
+  "country": "США",
+  "genres": [
+   "Биология и эволюция",
+   "Научно-популярное",
+   "Мозг и нейронауки",
+   "Здоровье и тело"
+  ],
+  "confidence": "high",
+  "rating": 4.2,
+  "rating_count": 5,
+  "id": "robertsapolsky|whyzebrasdontgetulcers",
+  "image": "covers/216b94ce7aa5.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Реальность в рекламе",
+  "title_original": "Reality in Advertising",
+  "author": "Россер Ривз",
+  "author_original": "Rosser Reeves",
+  "year": 1961,
+  "country": "США",
+  "genres": [
+   "Маркетинг и реклама",
+   "Бизнес и стартапы"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "rosserreeves|realityinadvertising",
+  "image": "covers/9e2aad5a931f.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Ты вся светишься!",
+  "title_original": "Mögest du glücklich sein",
+  "author": "Лаура Малина Сейлер",
+  "author_original": "Laura Malina Seiler",
+  "year": 2017,
+  "country": "Германия",
+  "genres": [
+   "Мотивация и цели",
+   "Самооценка",
+   "Осознанность"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "lauramalinaseiler|mogestduglucklichsein",
+  "image": "covers/09369455cff6.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Психика и жизнь. Внушение",
+  "title_original": "Психика и жизнь. Внушение",
+  "author": "Владимир Михайлович Бехтерев",
+  "author_original": "Владимир Михайлович Бехтерев",
+  "year": 1902,
+  "country": "Россия",
+  "genres": [
+   "Мозг и нейронауки",
+   "Психотерапия и методы",
+   "Научно-популярное"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "владимирмихаиловичбехтерев|психикаижизньвнушение",
+  "image": "covers/b28d0162422e.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Хорошая кровь способна вылечить всё",
+  "title_original": "血流がすべて解決する",
+  "author": "Хориэ Акиёси",
+  "author_original": "Akiyoshi Horie",
+  "year": 2016,
+  "country": "Япония",
+  "genres": [
+   "Здоровье и тело",
+   "Медицина"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "akiyoshihorie|血流かすへて解決する",
+  "image": "covers/360220e63d56.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Революция надежды",
+  "title_original": "The Revolution of Hope: Toward a Humanized Technology",
+  "author": "Эрих Фромм",
+  "author_original": "Erich Fromm",
+  "year": 1968,
+  "country": "США",
+  "genres": [
+   "Философия",
+   "Социальная психология",
+   "Политика и общество"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "erichfromm|therevolutionofhopetowardahumanizedtechnology",
+  "image": "covers/e93c3c6305ee.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Эмоциональный интеллект",
+  "title_original": "Emotional Intelligence: Why It Can Matter More Than IQ",
+  "author": "Дэниел Гоулман",
+  "author_original": "Daniel Goleman",
+  "year": 1995,
+  "country": "США",
+  "genres": [
+   "Эмоции и эмоциональный интеллект",
+   "Социальная психология",
+   "Мозг и нейронауки"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "danielgoleman|emotionalintelligencewhyitcanmattermorethaniq",
+  "image": "covers/67315e45ae6f.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Karmalogic",
+  "title_original": "Karmalogic",
+  "author": "Алексей Ситников",
+  "author_original": "Алексей Ситников",
+  "year": 2016,
+  "country": "Россия",
+  "genres": [
+   "Эзотерика и символизм",
+   "Философия",
+   "Мотивация и цели"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "алексеиситников|karmalogic",
+  "image": "covers/9a62e2f1a167.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Взрослые дети эмоционально незрелых родителей",
+  "title_original": "Adult Children of Emotionally Immature Parents",
+  "author": "Линдси К. Гибсон",
+  "author_original": "Lindsay C. Gibson",
+  "year": 2015,
+  "country": "США",
+  "genres": [
+   "Травма и детство",
+   "Отношения и любовь",
+   "Психотерапия и методы"
+  ],
+  "confidence": "high",
+  "rating": 4.65,
+  "rating_count": 17,
+  "id": "lindsaycgibson|adultchildrenofemotionallyimmatureparents",
+  "image": "covers/c87771e709b0.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Секс в человеческой любви",
+  "title_original": "Sex in Human Loving",
+  "author": "Эрик Берн",
+  "author_original": "Eric Berne",
+  "year": 1970,
+  "country": "США",
+  "genres": [
+   "Отношения и любовь",
+   "Психоанализ",
+   "Социальная психология"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "ericberne|sexinhumanloving",
+  "image": "covers/5ad51873f606.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "От выгорания к балансу",
+  "title_original": "Burnout Survival Kit: Instant Relief for When You're Stressed, Overwhelmed, or at Breaking Point",
+  "author": "Имоджен Далл",
+  "author_original": "Imogen Dall",
+  "year": 2020,
+  "country": "Великобритания",
+  "genres": [
+   "Тревога и депрессия",
+   "Привычки и продуктивность",
+   "Здоровье и тело"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "imogendall|burnoutsurvivalkitinstantreliefforwhenyourestressedoverwhelmedoratbreakingpoint",
+  "image": "covers/209fb2423d0e.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Индустрия счастья",
+  "title_original": "The Happiness Industry: How the Government and New Technologies Conquered Our Well-Being",
+  "author": "Уильям Дэвис",
+  "author_original": "William Davies",
+  "year": 2015,
+  "country": "Великобритания",
+  "genres": [
+   "Экономика",
+   "Политика и общество",
+   "Социальная психология"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "williamdavies|thehappinessindustryhowthegovernmentandnewtechnologiesconqueredourwellbeing",
+  "image": "covers/863f098f1213.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Поздний расцвет",
+  "title_original": "Late Bloomers: The Power of Being a Late Bloomer in a Fast-Paced World",
+  "author": "Рич Карлгаард",
+  "author_original": "Rich Karlgaard",
+  "year": 2019,
+  "country": "США",
+  "genres": [
+   "Мотивация и цели",
+   "Карьера",
+   "Социальная психология"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "richkarlgaard|latebloomersthepowerofbeingalatebloomerinafastpacedworld",
+  "image": "covers/46a9849c2b84.jpg",
+  "pins": [],
+  "added": null,
+  "source": "screenshot",
+  "section": "психология"
+ },
+ {
+  "title": "Портрет художника в юности",
+  "title_original": "A Portrait of the Artist as a Young Man",
+  "author": "Джеймс Джойс",
+  "author_original": "James Joyce",
+  "year": 1916,
+  "country": "Ирландия",
+  "genres": [
+   "Зарубежная классика",
+   "Роман взросления",
+   "Интеллектуальная проза"
+  ],
+  "confidence": "high",
+  "rating": 3.38,
+  "rating_count": 42,
+  "id": "jamesjoyce|aportraitoftheartistasayoungman",
+  "image": "https://i.pinimg.com/736x/26/2f/37/262f37f83ba851b60dd3518ef09a3ff4.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShxhMYhHcHHOjMFDXMA-Y5ZHrb7KtOkAXo5jDKbCM4kbK5W0/"
+  ],
+  "added": "Thu, 05 Nov 2026 08:08:23 GMT"
+ },
+ {
+  "title": "Орегонская тропа",
+  "title_original": "The Oregon Trail",
+  "author": "Фрэнсис Паркман",
+  "author_original": "Francis Parkman",
+  "year": 1849,
+  "country": "США",
+  "genres": [
+   "Зарубежная классика",
+   "Приключения",
+   "История"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "francisparkman|theoregontrail",
+  "image": "https://i.pinimg.com/736x/26/2f/37/262f37f83ba851b60dd3518ef09a3ff4.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShxhMYhHcHHOjMFDXMA-Y5ZHrb7KtOkAXo5jDKbCM4kbK5W0/"
+  ],
+  "added": "Thu, 05 Nov 2026 08:08:23 GMT"
+ },
+ {
+  "title": "Будущее одной иллюзии",
+  "title_original": "Die Zukunft einer Illusion",
+  "author": "Зигмунд Фрейд",
+  "author_original": "Sigmund Freud",
+  "year": 1927,
+  "country": "Австрия",
+  "genres": [
+   "Психоанализ",
+   "Философия",
+   "Религия"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "sigmundfreud|diezukunfteinerillusion",
+  "image": "https://i.pinimg.com/736x/26/2f/37/262f37f83ba851b60dd3518ef09a3ff4.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShxhMYhHcHHOjMFDXMA-Y5ZHrb7KtOkAXo5jDKbCM4kbK5W0/"
+  ],
+  "added": "Thu, 05 Nov 2026 08:08:23 GMT"
+ },
+ {
+  "title": "Уайнсбург, Огайо",
+  "title_original": "Winesburg, Ohio",
+  "author": "Шервуд Андерсон",
+  "author_original": "Sherwood Anderson",
+  "year": 1919,
+  "country": "США",
+  "genres": [
+   "Зарубежная классика",
+   "Рассказы и новеллы",
+   "Психологический роман"
+  ],
+  "confidence": "high",
+  "rating": 3.4,
+  "rating_count": 10,
+  "id": "sherwoodanderson|winesburgohio",
+  "image": "https://i.pinimg.com/736x/26/2f/37/262f37f83ba851b60dd3518ef09a3ff4.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShxhMYhHcHHOjMFDXMA-Y5ZHrb7KtOkAXo5jDKbCM4kbK5W0/"
+  ],
+  "added": "Thu, 05 Nov 2026 08:08:23 GMT"
+ },
+ {
+  "title": "Повесть о двух городах",
+  "title_original": "A Tale of Two Cities",
+  "author": "Чарльз Диккенс",
+  "author_original": "Charles Dickens",
+  "year": 1859,
+  "country": "Великобритания",
+  "genres": [
+   "Зарубежная классика",
+   "Исторический роман"
+  ],
+  "confidence": "high",
+  "rating": 3.79,
+  "rating_count": 213,
+  "id": "charlesdickens|ataleoftwocities",
+  "image": "https://i.pinimg.com/736x/26/2f/37/262f37f83ba851b60dd3518ef09a3ff4.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShxhMYhHcHHOjMFDXMA-Y5ZHrb7KtOkAXo5jDKbCM4kbK5W0/"
+  ],
+  "added": "Thu, 05 Nov 2026 08:08:23 GMT"
+ },
+ {
+  "title": "Пироги и пиво, или Скелет в шкафу",
+  "title_original": "Cakes and Ale: or, the Skeleton in the Cupboard",
+  "author": "Сомерсет Моэм",
+  "author_original": "W. Somerset Maugham",
+  "year": 1930,
+  "country": "Великобритания",
+  "genres": [
+   "Зарубежная классика",
+   "Сатира и юмор",
+   "Литература о книгах"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "wsomersetmaugham|cakesandaleortheskeletoninthecupboard",
+  "image": "https://i.pinimg.com/736x/4b/04/c1/4b04c1b4a0802dce380dde212161983f.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShw2moxYXZcsEF723exyQLK0Mz00edBHHQp8gbCQWbomER4Q/"
+  ],
+  "added": "Sun, 26 Apr 2026 19:44:20 GMT"
+ },
+ {
+  "title": "Ветер в ивах",
+  "title_original": "The Wind in the Willows",
+  "author": "Кеннет Грэм",
+  "author_original": "Kenneth Grahame",
+  "year": 1908,
+  "country": "Великобритания",
+  "genres": [
+   "Детская литература",
+   "Сказки",
+   "Зарубежная классика",
+   "Приключения"
+  ],
+  "confidence": "high",
+  "rating": 4.07,
+  "rating_count": 59,
+  "id": "kennethgrahame|thewindinthewillows",
+  "image": "https://i.pinimg.com/736x/4b/e6/eb/4be6eb7c72d9f845de4cfa5a3319f1eb.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShxUhZyPj3lOBxkv1tn_uRQ5fc1rFK5bCeGhcre1O_H9T5wi/"
+  ],
+  "added": "Sat, 27 Jun 2026 08:51:48 GMT"
+ },
+ {
+  "title": "Соблазн быть счастливым",
+  "title_original": "La tentazione di essere felici",
+  "author": "Лоренцо Мароне",
+  "author_original": "Lorenzo Marone",
+  "year": 2015,
+  "country": "Италия",
+  "genres": [
+   "Современная проза",
+   "Уютная проза",
+   "Психологический роман"
+  ],
+  "confidence": "high",
+  "rating": null,
+  "rating_count": 0,
+  "id": "lorenzomarone|latentazionediesserefelici",
+  "image": "https://i.pinimg.com/736x/b4/e3/7a/b4e37abea6a05dd3e8d0f2e039fba928.jpg",
+  "pins": [
+   "https://www.pinterest.com/pin/e1_AfqPShzstpdylinU1oexlQ2QTcmWkEGo6zDU5RH2CyPNtLuoTN85/"
+  ],
+  "added": "Wed, 28 Oct 2026 08:57:48 GMT"
+ }
+]

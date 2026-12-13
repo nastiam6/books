@@ -1,0 +1,9 @@
+{
+  "name": "Мои книги",
+  "short_name": "Книги",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f2ec",
+  "theme_color": "#3b2a20",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
